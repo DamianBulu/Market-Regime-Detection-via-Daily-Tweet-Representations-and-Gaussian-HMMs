@@ -1,0 +1,10 @@
+kagglehub
+numpy
+pandas
+polars
+pyarrow
+python-dotenv
+scikit-learn
+scipy
+yfinance
+gensim

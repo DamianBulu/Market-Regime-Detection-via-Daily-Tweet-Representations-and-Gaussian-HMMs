@@ -1,0 +1,107 @@
+========================================================================
+DATASET REPORT: tweets_continuous_2021-01_2022-06.parquet
+========================================================================
+Source file              : F:\University\Year3\NLP\HHM_MR\data\tweets_continuous_2021-01_2022-06.parquet
+Start date               : 2021-01-01 00:00:03
+End date                 : 2022-06-30 23:59:55
+Total number of tweets   : 6,443,253
+Calendar days (span)     : 546
+Days with tweets         : 546
+Days with missing tweets : 0
+Max tweets in a day      : 47,380 (date: 2021-05-13)
+Min tweets in a day      : 4,931 (date: 2021-04-04)
+Average tweets / day     : 11,800.83
+
+========================================================================
+SAMPLE: 3 TWEETS PER MONTH
+========================================================================
+
+--- Month 2021-01 (total tweets in month: 412,138; displayed: 3) ---
+  [1] (2021-01-05 08:59:40) @mc_andy_69: As generations go by they depend less on physical Stuff Cds=Spotify Dvds=Netflix Newspaper=the internet Gold=bitcoin As each generation goes by the physical asset is dying (Bitcoin has been around for just over one decade)
+  [2] (2021-01-17 12:40:13) @Muhd_Amrullah: a todo list for every bitcoiner: 1. run a full node 2. get a SHA 256 mining machine 3. go through the Issues tab on Bitcoin Core software 4. read through and contribute on mailing list 5. run your Bitcoin through @SamouraiWallet or @wasabiwallet done any of the above?
+  [3] (2021-01-28 18:16:47) @deussingulis: You were warned. The Epstein episode in broad daylight made it clear you are too weak to fight. Think of everything that has happened since that moment. You allowed this and you will continue too until you opt out entirely. #bitcoin
+
+--- Month 2021-02 (total tweets in month: 469,746; displayed: 3) ---
+  [1] (2021-02-01 01:40:00) @ltsweatvol6: ME TOO BUT I LOOKED IT UP AND IT LOOKS LIKE BITCOIN BUT LIEK A JOKE? LIKE NOT REAL JUST FOR FUN
+  [2] (2021-02-21 18:09:21) @moonboy_btc: Imagine equally buying into silver gold and bitcoin because you don't fully understand the significance of decentralized verifiable finite and uncounterfeitable bitcoin, and therefore keep complaining about people with <PRICE> saying HFSP and outperforming you percentage wise.
+  [3] (2021-02-24 06:31:44) @TikiRose: Bitcoin should be outlawed for investment and use within any nation who supports environmental activism to fight climate change. @ParisClimate should have all nations fighting Climate Change to ban bitcoin due to it's horrible carbon footprint due to it's electricity consumption
+
+--- Month 2021-03 (total tweets in month: 348,025; displayed: 3) ---
+  [1] (2021-03-13 22:30:40) @Bruced872: "everyone buy bitcoin so that everyone can makes lots of money". And they my hat blew off.
+  [2] (2021-03-15 14:03:14) @abod90x: Hello you who do charitable work,I wish you could donate some(20million satoshi (bitcoin)for the treatment of gynecomastia.Thank you,I am from Iran this message to some celebrities maybe one of them helped.wallet address (bc1qcgdwart0dnn8gg2dmu3lvq8e2z59g2nye707jt)
+  [3] (2021-03-16 08:07:16) @collectnpay: Cryptocurrency is becoming popular nowadays. Nevertheless, it is still a mystery for users, it is attractive. Today I tell you 10 facts about #cryptocurrency that may surprise you... #bitcoin #blockchain
+
+--- Month 2021-04 (total tweets in month: 322,899; displayed: 3) ---
+  [1] (2021-04-13 08:15:10) @_aizhel: A little push upward for the next New Time High for Bitcoin!!!
+  [2] (2021-04-24 01:56:36) @qckisa: About two-thirds of bitcoin holders who are spending their income on bitcoin are under 35, and make an average income and live in a rental. Moreover, about a third of bitcoin holders even have a college degree, so the overwhelming majority is the unsuspecting new generation...
+  [3] (2021-04-30 14:43:29) @flglmn: the weirdest thing is the way he keeps hashtagging bitcoin
+
+--- Month 2021-05 (total tweets in month: 524,142; displayed: 3) ---
+  [1] (2021-05-13 17:13:09) @woollymasters: Retail investors at the slightest bit of crypto fud #Bitcoin #Ethereum
+  [2] (2021-05-19 02:02:18) @BoobsNBitcoin: Being in bitcoin is like being in an abusive relationship. Years of torture and the highs are euphoric.
+  [3] (2021-05-27 20:49:30) @sheikki: Imagine how much money @amazon would save if they started using #bitcoin BSV for all their plumbing needs. It's basically a crime against their shareholders that they haven't done it already..
+
+--- Month 2021-06 (total tweets in month: 431,975; displayed: 3) ---
+  [1] (2021-06-16 15:00:04) @ask_lacy: kek. <PRICE> in 2 years will be 5. and you would be able to buy 1 millie worth of bitcoin right now. option A. thanks
+  [2] (2021-06-18 13:11:03) @fiatstandard: Are you chasing the <PRICE> on your unactivated account there? As long as once you claim it and turn it to bitcoin then shit on the scam it will be a win.
+  [3] (2021-06-26 23:32:03) @TheDailyBuzz9: Data fails to conclude that Bitfinex shorts are depressing Bitcoin price #USA #LatestUsNews
+
+--- Month 2021-07 (total tweets in month: 294,985; displayed: 3) ---
+  [1] (2021-07-14 01:20:03) @fintechandmore: Bitcoin Lovers: 5 Reasons to Buy Hut 8 Stock Today | | #investing #stocks #techstocks
+  [2] (2021-07-16 07:07:00) @DannyMa92197389: CryptoONE, this "whale" guy would never pay you anyway. Besides he is bankrupt. He put his ENTIRE NET WORTH in Bitcoin shorts last July 28 when Bitcoin was about <PRICE> It is up some 620% since.
+  [3] (2021-07-29 04:23:25) @UndeadTaze: What do you think about this Dogecoin is for everyday purchases and bitcoin is for like more expensive purchases
+
+--- Month 2021-08 (total tweets in month: 249,788; displayed: 3) ---
+  [1] (2021-08-15 15:57:44) @teloscoin: 2 halvings later. Bitcoin is at around 1800 new coins a day and we at 36000 .. so by annual halvings we catch up on that.
+  [2] (2021-08-25 07:14:14) @1113Manjunath: Sir matic me short karey kya Agar bit coin 47000 vala support lega too matic 110 leval aa sktha hai Please give suggestions sir
+  [3] (2021-08-30 18:51:33) @Steve04530920: BlackRock owns close to half a billion dollars worth of the #Bitcoin mining stocks $MARA & $RIOT ... that is a pretty strong play in BTC
+
+--- Month 2021-09 (total tweets in month: 268,940; displayed: 3) ---
+  [1] (2021-09-14 21:04:07) @AcquadroAnthony: As real inflation rates grow over the course of the decade, more investors will most likely want to use their #Bitcoin and #Ethereum as collateral for loans instead of selling crypto holdings for fiat to base the loans upon. $CYIO @HelioLending
+  [2] (2021-09-21 10:49:47) @Crypto__Yogi: Yeah, best not have an opinion on anything and have the people on TV decide what's good for us
+  [3] (2021-09-24 16:27:58) @livelovepineapl: Bitcoin FTW <PRICE>cos would love to invest in some for my daughter @pulte
+
+--- Month 2021-10 (total tweets in month: 354,737; displayed: 3) ---
+  [1] (2021-10-14 19:58:29) @EvaFoxU: Tesla Has Now Raised Over <PRICE> on its Bitcoin Investment as the Cryptocurrency Nears <PRICE> #Tesla #BTC
+  [2] (2021-10-19 05:18:13) @analyst_seth: Buy Bitcoin while we still refer to it as buying Bitcoin instead of buying sats
+  [3] (2021-10-27 22:46:55) @Mark 🧠💪💰: Fast forward to 2030 #ElSalvador is the wealthiest nation on earth 🌎 #Bitcoin
+
+--- Month 2021-11 (total tweets in month: 330,803; displayed: 3) ---
+  [1] (2021-11-05 10:48:51) @SolveExistence: Bitcoin people (me) need to consider a very dark path may be possible. The evil establishment is too cozy.
+  [2] (2021-11-12 23:19:25) @SDePace: I'm talking in a day you nitwit! I have bitcoin too....probably more than you. I highly doubt you were in at <PRICE>/share
+  [3] (2021-11-22 22:19:53) @REN29342408: what is this? #objbtc @CashApp $ReNdOtSoN #Bitcoin ??
+
+--- Month 2021-12 (total tweets in month: 306,099; displayed: 3) ---
+  [1] (2021-12-06 20:06:06) @lemonfilmblog: The exchange, which was valued at <PRICE> in 2018, provides a government-friendly way for people to buy, sell, and HODL (i.e., not sell, spend, or trade) cryptocurrencies like bitcoin, bitcoin cash, and ethereum. #techtrends #techno
+  [2] (2021-12-11 03:22:06) @camille94037: Yeah. I appreciate Church Clarity and I stopped following him when he went off the bitcoin end. So much yikes.
+  [3] (2021-12-19 23:52:14) @MiguelK50659451: He was an anti-masker, anti-vaxxer, and Big Lie supporter. He became a paid lobbyist for Cambodia then proclaimed as aUS Senator in the media that the Cambodian election (denounced widely as corrupt) as fair and free. He was doing the same in El Salvador for the Bitcoin dictator
+
+--- Month 2022-01 (total tweets in month: 379,968; displayed: 3) ---
+  [1] (2022-01-09 05:05:07) @jeevsthecurious: This guy isn't like your regular politician i.e. he doesn't talk from his rear end. This is why putting the right person in charge is important. Vote for freedom. Vote for #Bitcoin
+  [2] (2022-01-13 20:57:33) @Dedu Ciprian: If #Bitcoin closes with the weekly candle above the support trendline, that will be a huge confirmation that #BTC will be bullish again. Y'all follow @brian_chal he'ss a super underrated Bitcioner who have been following her tweet and tips closely Follow him
+  [3] (2022-01-16 16:32:51) @ImmortalTombat: Actually my dad with nearly 80 got it way before most of my friends around 30-40. He was supportive of my Bitcoin journey and also bought some for himself in 2017. Sadly he died before the run to <PRICE>, he would have loved to see it. So for me every run i shed a tear.
+
+--- Month 2022-02 (total tweets in month: 330,894; displayed: 3) ---
+  [1] (2022-02-08 04:12:30) @boxmining: Are we in a #cryptocurrency #bitcoin bull trap?
+  [2] (2022-02-16 20:49:01) @manisharmaptk: #BTCUSD #BITCOIN Possible scenario work in progress, Tic Tok
+  [3] (2022-02-25 19:32:27) @James897630481: My regret is that when I know crypto too deeply, I think bitcoin is dangerous if it becomes a currency because of decentralization which can cause wars everywhere because without fear of being penalized, so don't let Russia take control of bitcoin,
+
+--- Month 2022-03 (total tweets in month: 336,558; displayed: 3) ---
+  [1] (2022-03-06 17:03:28) @Discipln_trader: Recent reporting seems to indicate that El Salvador is moving towards totalitarian dictatorship based on #bitcoin
+  [2] (2022-03-24 23:23:45) @Sam Crozzlekahn: I’ve got a fever and there is only one cure for it. More #Bitcoin
+  [3] (2022-03-28 05:19:32) @achabo_j: #Bitcoin above <PRICE> In the next 8 hours.
+
+--- Month 2022-04 (total tweets in month: 310,504; displayed: 3) ---
+  [1] (2022-04-01 13:16:40) @RyFleisch: Bitcoin maximalism often gets thought of as foolish by those in and out of the crypto space But few remember God uses foolish things to shame the wise
+  [2] (2022-04-11 22:44:33) @PeaceAntz: #bitcoin Here's a short vlog from the #bitcoinmiami2022 conference:
+  [3] (2022-04-29 15:34:02) @RuyleTim: #bitcoin, everything else is gambling tokens or 2nd layer solutions.
+
+--- Month 2022-05 (total tweets in month: 371,994; displayed: 3) ---
+  [1] (2022-05-01 09:39:58) @Madiiee 🍀: Want to see #btc at <PRICE> by the end of this month #crypto #CoinMarketCapBirthday
+  [2] (2022-05-12 00:20:29) @MrsWhiteToo: Wonder why he didn't mention bitcoin and his YouTube guru in his vision.
+  [3] (2022-05-31 23:25:07) @CryptArq: There was a lot going on that night, that girls birthday and the bitcoin guy and the train cutting the city in half
+
+--- Month 2022-06 (total tweets in month: 399,058; displayed: 3) ---
+  [1] (2022-06-17 12:03:13) @mikeoxlong3000: The only thing that anyone cares about when it comes to Bitcoin is the price.
+  [2] (2022-06-23 18:55:32) @TheCryptoLord: $BTC #BTC tags daily MA 200 & MA 50
+  [3] (2022-06-29 20:10:27) @ozyman42: People who think bitcoin is a good long term investment really don't understand the potential of cryptocurrency. Value will come from applications run on-chain.
