@@ -22,3 +22,6 @@ data/*.parquet
 data/**/*.parquet
 data/*.npz
 data/**/*.npz
+
+# Datasets
+data/datasets/
